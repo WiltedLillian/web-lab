@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <link rel="stylesheet" href="css\\forms.css">
+</head>
+
+<div class="First">
+    <h1>ЗАО Птицефабрика №1</h1>
+    <form>
+        <label>Фамилия</label>
+        <input class="w-medium">
+
+        <label>Инициалы</label>
+        <input class="w-medium">
+
+        <label>Пароль</label>
+        <input type="password" class="w-medium">
+
+        <label>Адрес получателя</label>
+        <input class="w-large">
+
+        <label>Количество</label>
+        <input class="w-small">
+
+        <label>Тип</label>
+        <div>
+            <select>
+                <option>Куриные</option>
+            </select>
+            <select>
+                <option>Отборные</option>
+            </select>
+        </div>
+
+        <label>Доставка</label>
+        <div>
+            <input type="radio" name="delivery"> Почтой
+            <input type="radio" name="delivery"> Электронно
+            <input type="radio" name="delivery"> Курьером
+        </div>
+
+        <label>Требуется накладная</label>
+        <input type="checkbox">
+
+        <label>Дополнительная информация</label>
+        <textarea rows="4" class="w-large"></textarea>
+
+        <div>
+            <button>Заказать</button>
+            <button>Отменить</button>
+        </div>
+    </form>
+</div>
+
+<br>
+
+<div class="Second">
+    <form>
+        <h1>Пример формы регистрации сайта</h1>
+        <label>Логин:</label>
+        <input class="w-medium">
+
+        <label>Пароль:</label>
+        <input type="password" value="******" class="w-medium">
+
+        <label>URL-адрес сайта:</label>
+        <input type="url" value="http://" class="w-medium">
+
+        <label>Название сайта:</label>
+        <input class="w-medium">
+
+        <label>Описание сайта:</label>
+        <textarea rows="6" class="w-large"></textarea>
+
+        <label>Тема сайта:</label>
+        <select class="w-medium">
+            <option>Тема не выбрана</option>
+        </select>
+
+        <label for="banner">Баннер 88x31:</label>
+        <input type="file">
+
+        <br>
+        <div>
+            <button>Очистить</button>
+            <button>Отправить</button>
+        </div>
+    </form>
+</div>
+</body>
+
+</html>

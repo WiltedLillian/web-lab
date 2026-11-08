@@ -1,0 +1,44 @@
+body {
+    font-family: "Times New Roman", Times, serif;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+.First form {
+    display: grid;
+    grid-template-columns: 250px 400px;
+    row-gap: 10px;
+    column-gap: 15px;
+    align-items: center;
+}
+
+.First form>label {
+    text-align: right;
+}
+
+.First form>input {
+    justify-self: start;
+}
+
+.First form>div {
+    grid-column: 2;
+}
+
+.Second form {
+    display: grid;
+}
+
+.w-small {
+    width: 80px;
+}
+
+.w-medium {
+    width: 200px;
+}
+
+.w-large {
+    width: 380px;
+}
