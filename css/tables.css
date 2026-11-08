@@ -1,0 +1,15 @@
+th, td {
+  border: 1px solid black;
+}
+
+.first {
+  width: 500px;
+  text-align: center;
+  border-collapse: collapse;
+}
+
+.second {
+  width: 250px;
+  height: 250px;
+  border-collapse: collapse;
+}
