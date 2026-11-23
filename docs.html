@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <link rel="stylesheet" href="css\\docs.css">
+        <style>
+            .aqua {
+                background-color: aqua;
+            }
+            .yellow {
+                background-color: yellow;
+            }
+            .gray {
+                background-color: lightgray;
+            }
+            .blue {
+                color: blue;
+            }
+            .arial {
+                font-family: Arial, Helvetica, sans-serif;
+            }
+        </style>
+    </head>
+    
+    <body>
+        <h1 class="blue center"><span class="spacing">Таблицы</span> в HTML</h1>
+        <section>
+            <p><span class="aqua" style="margin-left: 40px;">Одним из наиболее мощных и широко применяемых в <b>HTML</b> средств являются <em><span >таблицы</span></em>.</span></p>
+            <p style="text-align: right;"><span class="yellow"><u>Понятие табличного представления данных не нуждается в дополнительном пояснении.</u> 
+            </span><span class="gray">В HTML таблицы используются не только для традиционно, как метод представления данных, но и как средство форматирования Web-страниц.</span></p>
+        </section>
+        <section>
+            <h2>Создание простейших HTML-таблиц</h2>
+            <p><em><span style="background-color: fuchsia; font-weight: 900;">Описание</span> <u>таблиц</u></em> <u>должно</u> располагаться внутри раздела документа &ltBody&gt.</p>
+            <p style="text-align: center;">Каждая <span class="blue"><u>таблица</u></span> должна начинаться тэгом &ltTABLE&gt и завершаться тэгом &lt/TABLE&gt.</p>
+            <p style="text-align: center;"><span class="blue" style="font-style: italic; font-weight: bold;">Каждая</span> строка начинается тегом &ltTR&gt (Table Row) и завершается тэгом &lt/TR&gt. <span style="color: red; font-style: italic; font-weight: bold;">Отдельная</span> ячейка в строке обрамляется парой тегов &ltTD&gt и &lt/TD&gt (Table Data) или &ltTH&gt и &lt/TH&gt (Table Header)</p>
+        </section>
+        <section>
+            <p class="right"><b>Таблица 1</b></p>
+            <p class="center blue"><em><s><b>Математические выражения</b></s></em></p>
+            <table>
+                <tr> 
+                    <td><em>Поле 1</em></td>    
+                    <td style="background-color: black; color: white; font-weight: bold;" class="center">Поле 2</td>    
+                    <td class="aqua right blue" style="font-weight: bold;">Поле 3</td>    
+                    <td style="background-color: pink; font-weight: bold; font-style: italic;"><u>Поле 4</u></td>    
+                    <td class="yellow center spacing" style="font-weight: bold;">Поле5</td>    
+                </tr>
+                <tr style="font-weight: bold;">
+                    <td class="blue">(a + b)<sup>2</sup></td>
+                    <td class="center">a<sup>2</sup>-b<sup>2</sup></td>
+                    <td class="right blue">(a-b)<sup>3</sup></td>
+                    <td>A<sub>1</sub>+A<sub>2</sub>+...A<sub>i</sub></td>
+                    <td class="center blue">y=x<sup>2</sup></td>
+                </tr>
+            </table>
+        </section>
+    </body>
+</html>

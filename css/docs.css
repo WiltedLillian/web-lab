@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 500px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+h2 {
+    color: darkmagenta;
+}
+
+th,
+td {
+    width: 100px;
+    border: 1px solid black;
+}
+
+.center {
+    text-align: center;
+}
+
+.right {
+    text-align: right;
+}
+
+.spacing {
+    letter-spacing: 5px;
+}
